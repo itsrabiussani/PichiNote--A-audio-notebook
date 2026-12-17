@@ -1,0 +1,43 @@
+# Gradle
+.gradle/
+.kotlin/
+build/
+app/build/
+*/build/
+captures/
+
+# Android / Build Artifacts
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+*.hprof
+
+# Keystore, Signing & Secrets
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+keystore.properties
+KEYSTORE_INFO.md
+.env
+.env.*
+!.env.example
+!keystore.properties.example
+
+# Local SDK & IDE Configuration
+local.properties
+.idea/
+*.iml
+*.iws
+*.ipr
+.cxx/
+.externalNativeBuild/
+
+# Logs & OS Files
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini

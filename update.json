@@ -1,0 +1,46 @@
+{
+  "latest": {
+    "versionCode": 1,
+    "versionName": "1.0.0",
+    "releaseName": "First Light",
+    "releaseDate": "2026-08-28",
+    "packageName": "com.pichipie.pichinote",
+    "apkName": "PichiNote.apk",
+    "minSdk": 26,
+    "targetSdk": 35,
+    "author": "Rabius Sani",
+    "company": "PichiPie Lab",
+    "changelog": [
+      "Initial public release of PichiNote",
+      "Core recording engine with foreground service and WakeLock",
+      "AES-256 encrypted local audio storage",
+      "PIN + Biometric app lock",
+      "5 audio quality presets (Economy to Lossless)",
+      "Immersive player with tappable waveform seekbar",
+      "Playback speed control (0.75× to 2.0×)",
+      "Loop mode and sleep timer with countdown",
+      "Categories, Tags, Favorites, Archive, full-text Search",
+      "Export to M4A and MP3",
+      "Animated splash screen with PichiPie Lab branding",
+      "Dynamic home screen with live 12-hr clock and time-aware greetings",
+      "User profile with local avatar photo support",
+      "Redesigned Settings with audio enhancement toggles",
+      "Material You theming with dark mode",
+      "VOICE_COMMUNICATION audio source for hardware noise processing",
+      "Local encrypted backup and restore"
+    ],
+    "isForceUpdate": false,
+    "isCritical": false,
+    "apkSizeBytes": 4223822,
+    "sha256": "1F634B11C962B44041470E0DB63A70F0559DD322BF0B14554CE8F27F32643C17",
+    "notes": "First stable release. Fully offline, zero telemetry."
+  },
+  "history": [
+    {
+      "versionCode": 1,
+      "versionName": "1.0.0",
+      "releaseDate": "2026-08-28",
+      "summary": "Initial release"
+    }
+  ]
+}
